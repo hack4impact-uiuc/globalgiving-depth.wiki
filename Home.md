@@ -16,25 +16,27 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 	#### Bag of Words Classifier
 
 ### Clustering:
-	#### K-Means with Document Embeddings
 
-	#### Unsupervised Latent Dirichlet Allocation (LDA)
+#### K-Means with Document Embeddings
 
-	#### Guided LDA
+#### Unsupervised Latent Dirichlet Allocation (LDA)
 
-	#### Expectation Maximization
+#### Guided LDA
+
+#### Expectation Maximization
 
 ### Data Processing/Visualization:
-	#### Word → Document Embeddings
 
-	#### Visualization with PCA
+#### Word → Document Embeddings
 
-	#### N-Grams
+#### Visualization with PCA
 
-	#### HTML Parser
+#### N-Grams
+
+#### HTML Parser
 
 ## Conclusions
 
-	Include, $\forall$ sections of the approaches, suggestions on ways to move forward.
-	Talk about new/data-driven categories
-	Idk exactly what else, but what did we learn?
+Include, $\forall$ sections of the approaches, suggestions on ways to move forward.
+Talk about new/data-driven categories
+Idk exactly what else, but what did we learn?
