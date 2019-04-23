@@ -11,9 +11,10 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 ## Approaches
 
 ### Classification:
-	#### Stochastic Gradient Descent Classifier
 
-	#### Bag of Words Classifier
+#### Stochastic Gradient Descent Classifier
+
+#### Bag of Words Classifier
 
 ### Clustering:
 
