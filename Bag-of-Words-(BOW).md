@@ -14,3 +14,5 @@ LDA is a clustering method dveleoped to cluster text according to FTIDFTTDFD
               ||----w |
               ||     ||
 ```
+
+have picture somewhere
