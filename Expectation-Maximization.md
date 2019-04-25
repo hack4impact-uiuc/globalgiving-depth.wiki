@@ -7,4 +7,8 @@ We used a dataset consisting of text scraped from non-profit organization websit
 ## Results
 However, most organizations would be clustered into 1 of 3 clusters, while the remaining 10 or so clusters would be mostly empty. Additionally, we found that the clusters had little to no correlation to the given categorization of the organizations.
 
-Even when using a weighting corresponding to the proportion of each categorization in the dataset, this method had no results.
+We thought that this could be due to a disproportionate dataset - with some categories having higher frequencies than others. However, even when using a weighting corresponding to the proportion of each categorization in the dataset, this method had no results.
+
+Our lack of results has a few potential causes:
+1. our dataset was not very clean (the text scraped from websites still contained extraneous words)
+2. many organizations were miscategorized
