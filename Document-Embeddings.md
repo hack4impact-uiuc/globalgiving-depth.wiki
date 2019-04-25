@@ -8,7 +8,7 @@ Developed word embeddings, then visualization, augmented it with document embedd
 ### Doc2Vec
 We used Gensim's Doc2Vec to create document vectors for each document in the dataset. Doc2Vec document vectors are numeric representations of the document of words.
 
-In the initialization of a DocumentEmbeddings object, a file path `data_file` is provided, consisting of a json file of json objects with a "summary" text field.
+In the initialization of a DocumentEmbeddings object, a file path `data_file` is provided of a json file. This file must have a list of json objects with a "summary" text field.
 
 The `train` method creates Doc2Vec document vectors from the dataset. There are a few optional parameters that can be customized.
 ```
