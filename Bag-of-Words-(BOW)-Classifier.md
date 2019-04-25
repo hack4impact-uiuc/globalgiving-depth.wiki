@@ -1,9 +1,9 @@
 ## Summary
-Bag of words is a statistical method of classifying documents based off the frequency and relevance of words in a document's text. In this implementation, bag of words is used to classify nonprofit organizations using their website's text.
+Bag of words is a statistical method of classifying documents based off the frequency and relevance of words in a document's text. In this implementation, bag of words is used to classify nonprofit organizations using their website's text. Sample code to run bag of words can be seen in a jupyter notebook in the "classification" file.
 
 Bag of words works in two steps:
 1. Generate a dictionary of words with tf-idf scores for each category for the classifier to reference
-2. Use the bag of words algorithm to classify organizations by counting/scoring the words contained in the website's text. The highest scored categories are the predicted classifications given to the organization
+2. Use the bag of words algorithm to classify organizations by counting/scoring the words contained in the website's text. The highest scored categories are the predicted classifications given to the organization.
 
 ## What is TF-IDF?
 Tf-idf is a weighting scheme that assigns each term in a document a weight based on its term frequency (tf) and inverse document frequency (idf). Tf-idf is especially valuable in the bag of words algorithm to increase the accuracy of its predictions by scoring words in an organization's text with a weighted score accounting for its relevance to each category, rather than simply summing the number of words that appear in each category.
@@ -12,24 +12,18 @@ Tf-idf is a weighting scheme that assigns each term in a document a weight based
 * The word "peacock" would also be more common in websites with the theme "animal", rather than "economic development", accounted for by the "tf" in tf-idf scoring to indicate that multiple occurences of the same word in a given category will incline a prediction of that category.
 
 ## Why bag of words?
-[occam's razor]
+Following occam's razor, sometimes the simplest implementation is the best one. Thus, we decided to test bag of words as one of the many classification methods to classify non-profit organizations with surprising results: the highest f1 score of all the methods tested (0.538).
+
+## How we implemented bag of words
+In our implementation, [incomplete]
 
 ## Important note:
-In this current implementation, bag of words predicts the 5 highest scored categories to give a broad understanding of the organizations mission, as well as the highest f1 score. This number is 100% arbitrary and can be changed. [more details]
+In this current implementation, bag of words predicts the 6 highest scored themes to give a broad understanding of the organizations mission, as well as the highest f1 score. Ultimately, this number is arbitrary and can be changed. Several methods were tested to predict themes, including predicting themes scored higher than an arbitrary mathematically calculated threshold or themes containing a percentage of relevant words higher than an arbitrary threshold (ex. 50% or more of words being from education). However, these proved to be ineffective as they either produced a poor f1 score or were simply to difficult to produce consistent f1 scores.
 
-## More details about functionality (maybe include references)
-Input, output files
-
-## File Structure
-### Predictions.json
-Format:
-[
-   [0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0],
-   ...
-]
-
-
+## File Structures
 ### Training.json
+A file containing training data for the classifiers, pulled directly from Global Giving's API.
+
 Format:
 The training data objects contain the following fields:
 
@@ -39,9 +33,33 @@ The training data objects contain the following fields:
    * Example: if `targets[0][3] == 0`, then organization 0 has a negative predicted theme 3 ()
 * "urls" : list of urls of each organization in global giving's database
 * "text" : list of text scraped from the organization's website
+Each index in "targets", "urls", and "text" corresponds to the same organization across all lists.
 
+Format: 
+```
+{
+    "themes" : {
+        "education" : 1,
+        ...
+    },
+    "targets" : [
+        [0,0,0,1,0,0,1,1,1,0,0,1,1,0,0,0,0,0],
+        ...
+    ],
+    "urls" : [
+        "www.globalgiving.com",
+        ...
+    ],
+    "text" : [
+        "a platform to connect donors to non-profit organizations...",
+        ...
+    ]
+}
+```
 
 ### Dictionary.json
+A file containing relevant words with tf-idf scores for each theme in Global Giving's database. A key component in the bag of words classifier, this is necessary to score an organizations' text for classification.
+
 Format:
 ```
 {
@@ -69,21 +87,23 @@ Format:
 }
 ```
 
+### Testing.json
+A file containing Global Giving's database for quick testing purposes, pulled directly from Global Giving's API.
 
-## Implementation details (how work? how use? what do? include links to a jupyter notebook example)
-API documentation
+### Predictions.json
+A file to store the predictions made by the bag of words classifier: a list of lists of the predicted themes by index (given by "themes" from training.json)
 
-## What can you do with this? (examples of how to leverage this on GG side)
-## Conclusions and findings
+Format:
 ```
- __________________________________________ 
-| May your camel be as swift as the wind.  |
- ------------------------------------------ 
-      \   ^__^
-       \  (oo)\_______
-          (__)\       )\/\
-              ||----w |
-              ||     ||
+[
+   [0,0,0,0,1,1,0,0,0,0,0,0,0,0,0,0,0,0],
+   ...
+]
 ```
 
-have picture somewhere
+## Use Cases
+While the bag of words classifier may not produce an optimal f1-score, it's strengths are in discovering a broad idea of what the organization's mission is by predicting the top themes of an organization, with an accuracy rate of above (when predicting only the top two themes, bag of words correctly predicts at least one of the organizations' themes 87% of the time). In this way, bag of words can be useful to the vetting process by offering Global Giving's team an idea of what new organization's are without explicitly reading their website.
+
+
+## Final Conclusions and findings
+In developing bag of words, we found that it has proven to be the most accurate above various others methods like LDA, SGD, and Naive-Bayes. To achieve this accuracy [incomplete]
