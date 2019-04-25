@@ -46,6 +46,40 @@ In our specific implementation, we used project summaries, given to us by Global
 The goals is to then label these clusters and use them as a basis to compare new projects or non-profit organizations that have yet to be classified.
 
 ### Implementation
+Within the DocumentEmbeddings Class, there is a `cluster` method that takes in one argument, `n_clusters`, which specifies the number of K-Means clusters. This method will use the scikit-learn KMeans algorithm to create a KMeans model.
+
+```
+def cluster(self, n_clusters=14):
+        """
+        Cluster document vectors using k-means
+        n_clusters: int - number of clusters
+
+        Return:
+          kmeans_model: KMeans model
+        """
+``` 
+
+Using the KMeans model, we can then get the centroids (center of each cluster). The `get_centroids` method returns these centroids.
+
+```
+def get_centroids(self):
+        """
+        Get centroids (center of each cluster) from the KMeans model
+        Return:
+          centroids
+        """
+```
+
+We can also print the top `n` words from each centroid using the `print_centroids` method.
+
+```
+def print_centroids(self, topn):
+        """
+        Print top n words from each centroid from the KMeans model
+        Prints (word, similarity (as a float))
+        topn: int - top n words to print
+        """
+```
 
 ### How to use this
 ## Conclusions and findings
