@@ -5,6 +5,38 @@ Developed word embeddings, then visualization, augmented it with document embedd
 ## Word Embeddings
 
 ## Document Embeddings
+### Doc2Vec
+We used Gensim's Doc2Vec to create document vectors for each document in the dataset. Doc2Vec document vectors are numeric representations of the document of words.
+
+In the initialization of a DocumentEmbeddings object, a file path `data_file` is provided, consisting of a json file of json objects with a "summary" text field.
+
+The `train` method creates Doc2Vec document vectors from the dataset. There are a few optional parameters that can be customized.
+```
+def train(self, vector_size=100, window=10, min_count=500,
+              workers=1000, dm=1, alpha=0.025, min_alpha=0.001,
+              epochs=1, start_alpha=0.002, end_alpha=-0.016):
+        """
+        Train documents with Doc2Vec
+        vector_size: int - size of document vectors generated
+        window: int - maximum distance between the current and predicted
+          word within a sentence
+        min_count: int - ignores all words with total frequency lower than this
+        workers: int - uses this many worker threads to train the model
+        dm: {1,0} defines the training algorithm. If dm=1, uses 'distributed
+          memory (PV-DM); otherwise uses 'distributed bag of words' (PV-DBOW)
+        alpha: float - initial learning rate
+        min_alpha: float - learning rate linearly drops to min_alpha
+        epochs: int - number of iterations (epochs) over the corpus
+        start_alpha: float - initial learning rate (replaces initial alpha
+          in constructor)
+        end_alpha: float - final learning rate; drops linearly from start_alpha.
+          replaces min_alpha from constructor
+
+        Return:
+          model: Doc2Vec model
+        """
+```
+
 ### K-Means
 ### Summary
 K-Means clustering is an unsupervised algorithm that allows us to take a dataset and make inferences as to the similarities between documents.
