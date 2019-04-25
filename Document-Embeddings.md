@@ -38,14 +38,12 @@ def train(self, vector_size=100, window=10, min_count=500,
 ```
 
 ### K-Means
-### Summary
 K-Means clustering is an unsupervised algorithm that allows us to take a dataset and make inferences as to the similarities between documents.
 
 In our specific implementation, we used project summaries, given to us by GlobalGiving, as documents in our K-Means clustering algorithm. From those clusters, we are then able to visualize what projects are most similar to each other. Additionally, we used K-Means in conjunction with document vectors (from Doc2Vec) where the project summaries are the documents.
 
 The goals is to then label these clusters and use them as a basis to compare new projects or non-profit organizations that have yet to be classified.
 
-### Implementation
 Within the DocumentEmbeddings Class, there is a `cluster` method that takes in one argument, `n_clusters`, which specifies the number of K-Means clusters. This method will use the scikit-learn KMeans algorithm to create a KMeans model.
 
 ```
@@ -80,7 +78,5 @@ def print_centroids(self, topn):
         topn: int - top n words to print
         """
 ```
-
-### How to use this
 ## Conclusions and findings
 
