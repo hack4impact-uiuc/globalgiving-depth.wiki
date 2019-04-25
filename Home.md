@@ -10,6 +10,8 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 
 ## Approaches
 
+#### [General Recategorization Proposal](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme)
+
 ### Classification:
 
 #### Stochastic Gradient Descent Classifier
