@@ -9,9 +9,57 @@ In general, when using this classifier, you will want to do two main things: `fi
 
 `fit` takes in data that will result from running `set_up_training_data` on a dataset of proper format (described below).  `predict` takes in data of the same format that `set_up_training_data` does.  We have provided [a sample dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/classification/data.json) of the format we specify for you to test/train the classifier on.
 
+```
+train_data, test_data = train_test_split(dataset, test_size=0.2, random_state=42)
+formatted_train_data = set_up_training_data(train_data, "formatted_train.json")
+classifier = NGO_SGDClassifier()
+classifier.fit(formatted_train_data)
+probabilities, predictions = classifier.predict(test_data)
+```
+
 For an example of how to use this classifier, check out the [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/classification/SGD_example.ipynb) for more details.
 
 ### File structures
+The sample dataset that we provide is a JSON file with format:
+```
+[
+    {
+        "_id": "7afbe3e5c91220d395d51e63a9f32705",
+        "text": "GlobalGiving: donate to charity projects around the world...",
+        "themes": [
+            { "name": "Animals", "id": "animals" },
+            ...
+        ],
+        "url": "https://www.globalgiving.org",
+        "country": "United States",
+        "name": "GlobalGiving"
+    },
+    ...
+]
+```
+`set_up_training_data` outputs (in addition to `fit` taking in) a file with format:
+```
+{
+    "themes": {
+        "Economic Development": 0,
+        "Education": 1,
+        ...
+    },
+    "targets": [
+        [11, 6, 15, 12, 0, 1, 7, 2, 3, 8, 4, 10, 16],
+        ...
+    ],
+    "urls": [
+        "http://www.globalgiving.org",
+        ...
+    ],
+    "text": [
+        "globalgiving: donate to charity projects around the world...",
+        ...
+    ]
+}
+```
+Each theme is given an index, and each array in targets corresponds with a url and string of text.  The numbers in the targets arrays correspond with the given theme indices.
 
 ### Functions
 `get_words(text)`: Cleans raw text from websites.
@@ -37,5 +85,6 @@ For an example of how to use this classifier, check out the [Jupyter Notebook](h
 `get_target_map(self)`: Returns the mapping of theme names to indices.
 
 ## Application (What can you do with this? (examples of how to leverage this on GG side))
+With this, GlobalGiving can 
 
 ## Conclusions and findings
