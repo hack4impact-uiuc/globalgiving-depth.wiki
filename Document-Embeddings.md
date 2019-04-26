@@ -6,7 +6,16 @@ Developed word embeddings, then visualization, augmented it with document embedd
 In the initialization of a WordVectors object, a file path `data_file` is provided. This file must have a list of objects with "summary" and 
 "theme" text fields. This is loaded as the dataset. Then the word embedding model [en_core_web_lg](https://spacy.io/models/en#en_core_web_lg) is loaded from [spacy](https://spacy.io/).
 
-The `get_word_vectors` method creates naive document vectors from the dataset. First, the 
+The `get_word_vectors` method creates naive document vectors from the dataset. First, the text is processed using the `get_words` helper function which lowercases all the words and removes all non-letter characters. Additionally, it also removes stopwords using the `remove_stopwords` function from [gensim.parsing.preprocessing](https://radimrehurek.com/gensim/parsing/preprocessing.html). Then using the loaded word_embedding model, word vectors are created and summed to make naive document vectors. These are also normalized.
+
+```
+ def get_word_vectors(self):
+        """
+        Creates naive document vectors by summing all word
+        vectors for each document and normalizes them.
+        Returns a list of naive document vectors.
+        """
+```
 
 ## Document Embeddings
 ### Doc2Vec
