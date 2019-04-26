@@ -4,13 +4,15 @@ Developed word embeddings, then visualization, augmented it with document embedd
 
 ## Word Embeddings
 In the initialization of a WordVectors object, a file path `data_file` is provided. This file must have a list of objects with "summary" and 
-"theme" text fields. Then the word embedding model [en_core_web_lg](https://spacy.io/models/en#en_core_web_lg) is loaded from [spacy](https://spacy.io/).
+"theme" text fields. This is loaded as the dataset. Then the word embedding model [en_core_web_lg](https://spacy.io/models/en#en_core_web_lg) is loaded from [spacy](https://spacy.io/).
+
+The `get_word_vectors` method creates naive document vectors from the dataset. First, the 
 
 ## Document Embeddings
 ### Doc2Vec
 We used Gensim's Doc2Vec to create document vectors for each document in the dataset. Doc2Vec document vectors are numeric representations of the document of words.
 
-In the initialization of a DocumentEmbeddings object, a file path `data_file` is provided. This file must have a list of objects with a "summary" text field.
+In the initialization of a DocumentEmbeddings object, a file path `data_file` is provided. This is loaded as the dataset. This file must have a list of objects with a "summary" text field.
 
 The `train` method creates Doc2Vec document vectors from the dataset. There are a few optional parameters that can be customized.
 ```
