@@ -3,7 +3,7 @@
 ### Implementation Specifics
 The text from each NGO to train from is put into a `CountVectorizer` with an ngram range of 1 to 2 and a maximum document frequency of .7.  This means that in the [document-term matrix](https://en.wikipedia.org/wiki/Document-term_matrix) generated, using both unigrams and bigrams as terms, and every term with a document frequency greater than .7 is not included in the final matrix.  Then, this matrix is fed into a `TfidfTransformer`, which generates a [tf-idf](https://en.wikipedia.org/wiki/Tf%E2%80%93idf) document-term matrix.  Finally, in order to label an NGO as multiple themes ([multi-label classification](https://en.wikipedia.org/wiki/Multi-label_classification)), we wrap the `SGDClassifier` (using log loss) in a `OneVsRestClassifier`, and feed both the tf-idf document term-matrix and the known assigned themes for each NGO into the classifier.
 
-## Usage (file structures, functions/docstrings, link to jupyter notebook)
+## Usage
 ### Basic functionality
 In general, when using this classifier, you will want to do two main things: `fit` and `predict`.  `fit` trains the classifier so that it is prepared to predict themes for NGOs, while `predict` actually predicts the themes and returns the assignments and probabilities for each assignment.
 
@@ -84,5 +84,5 @@ Each theme is given an index, and each array in targets corresponds with a url a
 
 `get_target_map(self)`: Returns the mapping of theme names to indices.
 
-## Application (What can you do with this? (examples of how to leverage this on GG side))
+## Application
 GlobalGiving can leverage this classifier to be an indicator or the themes an NGO will likely have, based on the probability score and predicted labels returned by `predict`.  While the f1 scores at the moment may not indicate this classifier is excellent, this can still be used to see what an NGO generally does, or what it does with a high probability.
