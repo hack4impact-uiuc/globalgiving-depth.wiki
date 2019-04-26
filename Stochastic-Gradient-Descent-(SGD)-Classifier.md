@@ -5,8 +5,36 @@ The text from each NGO to train from is put into a `CountVectorizer` with an ngr
 
 ## Usage (file structures, functions/docstrings, link to jupyter notebook)
 ### Basic functionality
+In general, when using this classifier, you will want to do two main things: `fit` and `predict`.  `fit` trains the classifier so that it is prepared to predict themes for NGOs, while `predict` actually predicts the themes and returns the assignments and probabilities for each assignment.
+
+`fit` takes in data that will result from running `set_up_training_data` on a dataset of proper format (described below).  `predict` takes in data of the same format that `set_up_training_data` does.  We have provided [a sample dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/classification/data.json) of the format we specify for you to test/train the classifier on.
+
+For an example of how to use this classifier, check out the [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/classification/SGD_example.ipynb) for more details.
+
 ### File structures
+
 ### Functions
+`get_words(text)`: Cleans raw text from websites.
+
+`set_up_training_data(dataset, outfile_name)`: Prepares a dataset to be fit to the classifier.
+
+`save_classifier(obj, filename)`: Saves the classifier.
+
+`load_classifier(filename)`: Loads the classifier.
+
+#### `NGO_SGDClassifier` Functions:
+
+`__init__(self)`: Does nothing.
+
+`fit(self, training_data)`: Fits the training data to the SGD model.
+
+`predict(self, testing_data)`: Predicts what categories should be assigned to the testing data.
+
+`get_f1_scores(self)`: Returns the mean f1 score over all predicted documents and a dictionary of category names to f1 scores.
+
+`get_testing_targets(self)`: Returns the actual categories for each document to predict.
+
+`get_target_map(self)`: Returns the mapping of theme names to indices.
 
 ## Application (What can you do with this? (examples of how to leverage this on GG side))
 
