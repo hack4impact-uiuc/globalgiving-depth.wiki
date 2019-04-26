@@ -14,23 +14,21 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 
 ### Classification:
 
-#### Stochastic Gradient Descent Classifier
+#### [Stochastic Gradient Descent Classifier](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Stochastic-Gradient-Descent-(SGD)-Classifier)
 
-#### Bag of Words Classifier
+#### [Bag of Words Classifier](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Bag-of-Words-(BOW)-Classifier)
 
 ### Clustering:
 
-#### K-Means with Document Embeddings
+#### [Document Embeddings](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Document-Embeddings)
 
-#### Unsupervised Latent Dirichlet Allocation (LDA)
+#### [Unsupervised Latent Dirichlet Allocation (LDA)](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Latent-Dirichlet-Allocation-(LDA))
 
 #### Guided LDA
 
-#### Expectation Maximization
+#### [Expectation Maximization](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Expectation-Maximization)
 
 ### Data Processing/Visualization:
-
-#### Word → Document Embeddings
 
 #### Visualization with PCA
 
