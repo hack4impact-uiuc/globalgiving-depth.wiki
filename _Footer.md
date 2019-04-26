@@ -1,1 +1,1 @@
-<div style="text-align:center"><img src="https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/images/applogo_color.png" width="150" alt="Made with <3 by Hack4Impact UIUC"></div>
+<img src="https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/images/applogo_color.png" width="100" alt="Made with <3 by Hack4Impact UIUC">
