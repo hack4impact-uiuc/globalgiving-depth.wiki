@@ -30,4 +30,7 @@ We thought that this could be due to a disproportionate dataset - with some cate
 
 Our lack of results has a few potential causes:
 1. our dataset was not very clean (the text scraped from websites still contained extraneous words)
-2. many organizations were miscategorized
+2. many organizations were miscategorized (many had "Children" as the primary category)
+3. there is no way to describe/numerically represent the similarity between documents using the current model
+
+From this, we started exploring a [new categorization schema](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme) and using numerical representations of documents like [document vectors](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Document-Embeddings).
