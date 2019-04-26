@@ -9,21 +9,21 @@ However, most organizations would be clustered into 1 of 3 clusters, while the r
 
 Below is a list of the clusters and the number of documents per category within each cluster.
 ```
-Cluster 0: {'Human Rights': 1, 'Health': 1, 'Education': 1}
+Cluster 0: {'Education': 1, 'Health': 1, 'Human Rights': 1}
 Cluster 1: {'Children': 6, 'Economic Development': 1, 'Education': 2, 'Democracy and Governance': 1, 'Women and Girls': 1}
-Cluster 2: {'Children': 1, 'Animals': 1, 'Health': 1}
-Cluster 3: {'Education': 2, 'Children': 2}
-Cluster 4: {'Democracy and Governance': 1, 'Health': 5, 'Environment': 2, 'Technology': 1, 'Economic Development': 7, 'Children': 14, 'Animals': 2, 'Education': 5, 'Climate Change': 2, 'Women and Girls': 3, 'Human Rights': 1}
-Cluster 5: {'Climate Change': 2, 'Economic Development': 1, 'Human Rights': 1, 'Health': 1, 'Children': 1}
-Cluster 6: {'Environment': 1, 'Education': 1, 'Climate Change': 1}
-Cluster 7: {'Health': 2, 'Climate Change': 2, 'Women and Girls': 2, 'Animals': 1, 'Children': 1}
-Cluster 8: {'Economic Development': 55, 'Climate Change': 14, 'Children': 104, 'Human Rights': 13, 'Education': 56, 'Health': 30, 'Women and Girls': 10, 'Environment': 10, 'Animals': 12, 'Democracy and Governance': 3, 'Technology': 7, 'Disaster Recovery': 10, 'Sport': 1, 'Microfinance': 1}
+Cluster 2: {'Animals': 1, 'Children': 1, 'Health': 1}
+Cluster 3: {'Children': 2, 'Education': 2}
+Cluster 4: {'Children': 14, 'Economic Development': 7, 'Education': 5, 'Health': 5, 'Women and Girls': 3, 'Animals': 2, 'Climate Change': 2, 'Environment': 2, 'Democracy and Governance': 1, 'Human Rights': 1, 'Technology': 1}
+Cluster 5: {'Climate Change': 2, 'Children': 1, 'Economic Development': 1, 'Health': 1, 'Human Rights': 1}
+Cluster 6: {'Climate Change': 1, 'Education': 1, 'Environment': 1}
+Cluster 7: {'Climate Change': 2, 'Health': 2, 'Women and Girls': 2, 'Animals': 1, 'Children': 1}
+Cluster 8: {'Children': 104, 'Education': 56, 'Economic Development': 55, 'Health': 30, 'Climate Change': 14, 'Human Rights': 13, 'Animals': 12, 'Disaster Recovery': 10, 'Environment': 10, 'Women and Girls': 10, 'Technology': 7, 'Democracy and Governance': 3, 'Microfinance': 1, 'Sport': 1}
 Cluster 9: {'Children': 3, 'Economic Development': 1}
-Cluster 10: {'Education': 2, 'Children': 2, 'Economic Development': 5, 'Animals': 1, 'Climate Change': 2, 'Health': 1}
-Cluster 11: {'Children': 4, 'Disaster Recovery': 1, 'Education': 2, 'Economic Development': 1}
-Cluster 12: {'Health': 2, 'Education': 2, 'Environment': 1}
-Cluster 13: {'Economic Development': 3, 'Environment': 2, 'Education': 6, 'Climate Change': 1, 'Children': 14, 'Health': 5, 'Women and Girls': 1}
-Cluster 14: {'Economic Development': 1, 'Children': 8, 'Climate Change': 1, 'Environment': 1}
+Cluster 10: {'Economic Development': 5, 'Children': 2, 'Climate Change': 2, 'Education': 2, 'Animals': 1, 'Health': 1}
+Cluster 11: {'Children': 4, 'Education': 2, 'Disaster Recovery': 1, 'Economic Development': 1}
+Cluster 12: {'Education': 2, 'Health': 2, 'Environment': 1}
+Cluster 13: {'Children': 14, 'Education': 6, 'Health': 5, 'Economic Development': 3, 'Environment': 2, 'Climate Change': 1, 'Women and Girls': 1}
+Cluster 14: {'Children': 8, 'Climate Change': 1, 'Economic Development': 1, 'Environment': 1}
 ```
 
 We thought that this could be due to a disproportionate dataset - with some categories having higher frequencies than others. However, even when using a weighting corresponding to the proportion of each categorization in the dataset, this method had no results.
