@@ -7,7 +7,7 @@ We used a dataset consisting of text scraped from non-profit organization websit
 ## Results
 However, most organizations would be clustered into 1 of 3 clusters, while the remaining 10 or so clusters would be mostly empty. Additionally, we found that the clusters had little to no correlation to the given categorization of the organizations.
 
-Below is a list of the clusters and the categories within each one.
+Below is a list of the clusters and the number of documents per category within each cluster.
 ```
 Cluster 0: {'Human Rights': 1, 'Health': 1, 'Education': 1}
 Cluster 1: {'Children': 6, 'Economic Development': 1, 'Education': 2, 'Democracy and Governance': 1, 'Women and Girls': 1}
