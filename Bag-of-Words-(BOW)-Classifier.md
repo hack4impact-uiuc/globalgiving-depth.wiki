@@ -15,7 +15,9 @@ Tf-idf is a weighting scheme that assigns each term in a document a weight based
 Following occam's razor, sometimes the simplest implementation is the best one. Thus, we decided to test bag of words as one of the many classification methods to classify non-profit organizations with surprising results: the highest f1 score of all the methods tested (0.538).
 
 ## How we implemented bag of words
-In our implementation, [incomplete]
+In our implementation, we generated a dictionary by web-scraping text from each organization's websites (listed as testing.json in the repo for running on jupyter notebook) and compiling the words from each websites into their classified categories given by Global Giving's database, complete with a tf-idf score. For example, if an NGO was classified as "Education" and "Women and Girls", the text on the website would be extracted and placed into those categories in the dictionary.
+
+Using that dictionary, we could then classify organizations using the algorithm. To test it's accuracy, we used Global Giving's dataset and did a 80/20 split of 80% of the organizations being used to train the dictionary and the remaining 20% to test classification on.
 
 ## Important note:
 In this current implementation, bag of words predicts the 6 highest scored themes to give a broad understanding of the organizations mission, as well as the highest f1 score. Ultimately, this number is arbitrary and can be changed. Several methods were tested to predict themes, including predicting themes scored higher than an arbitrary mathematically calculated threshold or themes containing a percentage of relevant words higher than an arbitrary threshold (ex. 50% or more of words being from education). However, these proved to be ineffective as they either produced a poor f1 score or were simply to difficult to produce consistent f1 scores.
@@ -106,4 +108,4 @@ While the bag of words classifier may not produce an optimal f1-score, it's stre
 
 
 ## Final Conclusions and findings
-In developing bag of words, we found that it has proven to be the most accurate above various others methods like LDA, SGD, and Naive-Bayes. To achieve this accuracy [incomplete]
+In developing bag of words, we found that it has proven to be the most accurate above various others methods like LDA, SGD, and Naive-Bayes. While higher than the rest, the accuracy rate is still too inaccurate to be used decisively. Thus, the best use of the classifier is to gain a broad idea of the mission of the NGOs to facilitate the vetting process, rather than a decisive classification. However, we recognize that bag of words accuracy can be improved easily with a better generated dictionary and tf-idf scores, and we hope that it can be a useful metric moving forward 
