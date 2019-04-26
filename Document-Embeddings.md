@@ -17,6 +17,38 @@ The `get_word_vectors` method creates naive document vectors from the dataset. F
         """
 ```
 
+The `reduce_word_vectors` method uses PCA to reduce the matrix of document vectors generated to two dimensions for ease of visualization. The parameters are a list of word vectors and the number of components to reduce to (the default is 2). This outputs a feature matrix and explained variance for use in visualization.
+
+```
+def reduce_word_vectors(self, vectors: list, pca_components=2):
+        """
+        Perform dimensionality reduction on feature matrix using PCA.
+        Parameters:
+            vectors: list of word vectors
+            PCA_components: an integer (default 2) which is the number of
+                principal components to use for PCA.
+        Returns:
+            X: reduced feature matrix, numpy.ndarray Nx2
+            explained_variance: percentage increase in explained variance due
+                to each principal component
+        """
+```
+
+The `visualize` method uses Matplotlib to generate graphs. It takes one parameter: a list of vector labels. This is used in coloring the documents for plotting. Additionally, an explained variance vs. dimensions graph is plotted.
+
+```
+def visualize(self, vector_labels: list):
+        """
+        Plots the reduced matrix of document embeddings using MatPlotLib.
+        Plotted documents are colored according to given labels.
+        Also plots a graph of explained variance vs. dimensions
+        Parameters:
+            vector_labels: list of labels for each document
+        Returns:
+            (fig, ax): the figure object and axis object which describes the
+                figure. This is returned so it can be plotted or saved.
+        """
+```
 ## Document Embeddings
 ### Doc2Vec
 We used Gensim's Doc2Vec to create document vectors for each document in the dataset. Doc2Vec document vectors are numeric representations of the document of words.
