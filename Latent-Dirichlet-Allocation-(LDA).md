@@ -18,11 +18,11 @@ We used Gensim's [LDA Multicore Module](https://radimrehurek.com/gensim/models/l
 
 We wrote our Unguided LDA implementation in the form of a Python class titled `NGOUnguidedLDA`, which can build an LDA model representing NGO topics in the following manner: 
 
-* After initial pre-processing of the text of each NGO used in training data, a `training_dict` is created containing the most significant words appearing in the training data. The designation of "significant" words is not based on frequency alone; these words also cannot appear in _too much_ of the training data. Why? Because if a word were to appear in the majority of NGO summaries, that word serves little purpose in helping differentiate these NGOs and form clusters.
-* Second, asdf (forming BOW corpus; mention optional TF-IDF corpus, further details below) 
-* asdf (LDA model created)
+* After initial pre-processing of the text of each NGO used in training data, a `training_dict` is created containing the most significant words appearing in the training data. The designation of "significant" words is not based on high frequency alone; a significant word also cannot appear in _too much_ of the training data. Why? Because if a word were to appear in the majority of NGO summaries, that word serves little purpose in helping differentiate these NGOs and form clusters.
+* Next, a `corpus` is created by only selecting words per project that can be found in `training_dict`. As a result, we now have a list of all the most significant words of our training data, separated by project. It's important to note that the user may choose (see the Usage section below) to use a tf-idf based corpus instead of the default [Bag of Words](https://en.wikipedia.org/wiki/Bag-of-words_model) corpus as described above. For more information on tf-idf and its benefits, see the TF-IDF section below.
+* The `corpus` is then fed into Gensim's LDA Multicore Module, giving us the `lda_model`, complete with the number of clusters (topics) specified by the user.
 
-Testing functionality built into the NGOUnguidedLDA class is detailed in the Usage section.
+Testing functionality built into the `NGOUnguidedLDA` class is detailed in the Usage section.
 
 ### TF-IDF
 
@@ -34,20 +34,54 @@ Benefits of using TF-IDF include providing weight to uncommon words in overall c
 
 ## Usage
 
-- include stuff about printing topics, testing the LDA model here
-
 ### NLTK
 In order to use the NGOUnguidedLDA class, it may be necessary to use the NLTK Downloader to obtain “stopwords,” “WordNetLemmatizer,” and other resources from the Natural Language Tool Kit. For more information, please see the NLTK documentation on [Installing NLTK data](https://www.nltk.org/data.html).
 
+### Input Data
+
+The sample [dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/project_summaries.json) we used with out LDA implementation uses project summaries provided by NGOs; it is important to note that this dataset is an example of clean text as opposed to the "scraped" text from websites often used with our classifier algorithms (see Conclusions and Findings for further explanation).
+
+The data itself is in JSON format; see a snippet from the project summaries JSON below:
+
+(insert snippet)
+
+As demonstrated in [lda_main.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/lda_main.py), sklearn's `train_test_split()` can be easily used to split the input data between `training_data` and `testing_data`. The `training_data` will be used to initialize the `NGOUnguidedLDA` object.
+
 ### Basic functionality 
 
-(Code Markdown)
+As stated above, our `NGOUnguidedLDA` object will be created by passing in `training_data`.
 
-(link Jupyter Notebook)
+(Some Code in Markdown)
+
+(Include stuff about printing topics, testing the LDA model here)
 
 (Include saving of LDA Model from lda_main.py)
 
+For a thorough example of using the `NGOUnguidedLDA` Class, see this [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/UnguidedLDA_Notebook.ipynb).
+
+(Note: Add more info on how LDA itself works (even though abstracted in our code by Gensim Module) in "Implementation - Background ?)
+
+### Functions
+
+The `NGOUnguidedLDA` Class contains the following functions:
+
+`__init__(self, training_data)`: Creates our NGOUnguidedLDA object.
+
+`process_projects(self)`: 
+
+`create_training_dict(self, max_proportion, num_keep)`: Creates dictionary containing the most significant words appearing in the training data.
+
+`create_lda_model(self, num_topics, num_workers, tf_idf)`: 
+
+`print_lda_topics(self)`:
+
+`test_lda_model(self, testing_data, top_topics, words_per_topic)`:
+
+The `UnguidedLDA.py` file also contains the function `preprocess_text(text)`, which will be used to break down text ...
+
 ## Application
+
+(short; point out potential value in discovering new topics, as demonstrated by the New Categorization Schema)
 
 ## Findings & Conclusions
 
@@ -57,4 +91,4 @@ In order to use the NGOUnguidedLDA class, it may be necessary to use the NLTK Do
 
 ### Possible Need for Guided / Semi-Supervised LDA
 
-(something something, link Guided LDA article)
+(link Guided LDA article)
