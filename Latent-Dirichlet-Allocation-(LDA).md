@@ -30,7 +30,7 @@ Testing functionality built into the `NGOUnguidedLDA` class is detailed in the U
 
 [TF-IDF](https://en.wikipedia.org/wiki/Tf–idf) refers to term-frequency-inverse document frequency, which will be used to reflect a word's importance to the projects it belongs to.
 
-TF stands for Term Frequency, and IDF stands for Inverse Document Frequency, which calculates the weight of "rare" words in the corpus; a word that rarely occurs in the corpus (increasing its significance to the documents it DOES belong to) will have a high IDF score. TF-IDF is the product of these two calculations.
+TF stands for Term Frequency, and IDF stands for Inverse Document Frequency, which calculates the weight of "rare" words in the corpus; a word that rarely occurs in the corpus (increasing its significance to the documents it _does_ belong to) will have a high IDF score. TF-IDF is the product of these two calculations.
 
 Benefits of using TF-IDF include providing weight to uncommon words in overall corpus, increasing their significance for classifying the projects they belong to.
 
@@ -41,7 +41,7 @@ In order to use the NGOUnguidedLDA class, it may be necessary to use the NLTK Do
 
 ### Input Data
 
-The sample [dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/project_summaries.json) we used with out LDA implementation uses project summaries provided by NGOs; it is important to note that this dataset is an example of clean text as opposed to the "scraped" text from websites often used with our classifier algorithms (see Conclusions and Findings for further explanation).
+The sample [dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/project_summaries.json) we used with our LDA implementation uses project summaries provided by NGOs; it is important to note that this dataset is an example of clean text as opposed to the "scraped" text from websites often used with our classifier algorithms (see Conclusions and Findings for further explanation).
 
 The data itself is in JSON format; see a snippet from the project summaries JSON below:
 
