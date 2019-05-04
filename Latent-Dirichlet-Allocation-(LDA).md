@@ -14,6 +14,8 @@ Like most implementations of LDA, ours is [unguided / unsupervised](https://en.w
 
 We used Gensim's [LDA Multicore Module](https://radimrehurek.com/gensim/models/ldamulticore.html) for the creation of the model itself.
 
+For an explanation of how LDA actually works, this [article](https://towardsdatascience.com/light-on-math-machine-learning-intuitive-guide-to-latent-dirichlet-allocation-437c81220158) may be of use. However, please note that a deeper understanding of LDA is not crucial for understanding the remainder of this Wiki Page, as the actual building of the LDA Model is handled by the above Gensim Module. What we built primarily deals with handling everything _before_ that final step, in addition to some final testing. 
+
 ### Specifics 
 
 We wrote our Unguided LDA implementation in the form of a Python class titled `NGOUnguidedLDA`, which can build an LDA model representing NGO topics in the following manner: 
@@ -109,7 +111,7 @@ The `UnguidedLDA.py` file also contains the function `preprocess_text(text)`, wh
 
 The primary application for this LDA implementation will be "clustering" together new topics to better represent the variety of NGOs. This will be especially important if Global Giving decides to dramatically change the current categorization structure and/or add new topics (see [New Categorization Schema](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme)).
 
-Although the `test_lda_model` functionality does allow one to "assign" new topics (in the testing data) via matching them with the best-fitting LDA model topic, we received mixed results with this. In general, the core purpose of this LDA implementation is to help generate topics, not to assign projects to topics.
+Although the `test_lda_model` functionality does allow one to "assign" new projects (in the testing data) via matching them with the best-fitting LDA model topic, we received mixed results with this. In general, the core purpose of this LDA implementation is to help generate topics, not to assign projects to topics.
 
 One important benefit regarding this LDA implementation is that since it only forms a model based on project/NGO text, it is not at all dependent upon the current topic structure or schema. 
 
