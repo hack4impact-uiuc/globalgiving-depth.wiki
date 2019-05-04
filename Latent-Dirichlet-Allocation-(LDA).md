@@ -107,7 +107,11 @@ The `UnguidedLDA.py` file also contains the function `preprocess_text(text)`, wh
 
 ## Application
 
-(short; point out potential value in discovering new topics, as demonstrated by the New Categorization Schema)
+The primary application for this LDA implementation will be "clustering" together new topics to better represent the variety of NGOs. This will be especially important if Global Giving decides to dramatically change the current categorization structure and/or add new topics (see [New Categorization Schema](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme)).
+
+Although the `test_lda_model` functionality does allow one to "assign" new topics (in the testing data) via matching them with the best-fitting LDA model topic, we received mixed results with this. In general, the core purpose of this LDA implementation is to help generate topics, not to assign projects to topics.
+
+One important benefit regarding this LDA implementation is that since it only forms a model based on project/NGO text, it is not at all dependent upon the current topic structure or schema. 
 
 ## Findings & Conclusions
 
