@@ -43,23 +43,49 @@ The sample [dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob
 
 The data itself is in JSON format; see a snippet from the project summaries JSON below:
 
-(insert snippet)
+```
+[
+    ...
+    {
+        'theme': 'Health', 
+        '_id': 38774, 
+        'summary': 'Prenatal vitamins could be the most critically-needed medicine in resource-poor communities...',
+        'title': 'Prenatal Vitamins for Women in Resource-Poor Areas'
+    }
+    ...
+]
+```
 
-As demonstrated in [lda_main.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/lda_main.py), sklearn's `train_test_split()` can be easily used to split the input data between `training_data` and `testing_data`. The `training_data` will be used to initialize the `NGOUnguidedLDA` object.
+As demonstrated in [lda_main.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/lda_main.py), sklearn's `train_test_split()` can be easily used to split the input data between `training_data` and `testing_data`. 
+
+```
+with open("project_summaries.json", "r") as datafile:
+    input_data = json.load(datafile)
+training_data, testing_data = train_test_split(input_data, test_size=0.01)
+```
 
 ### Basic functionality 
 
-As stated above, our `NGOUnguidedLDA` object will be created by passing in `training_data`.
+Our `NGOUnguidedLDA` object will be created by passing in `training_data` (obtained in the manner shown above).
+```
+clusterer = NGOUnguidedLDA(training_data)
+```
 
-(Some Code in Markdown)
+For detailed information on how to use the NGOUnguidedLDA class, please refer to this [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/UnguidedLDA_Notebook.ipynb). The functions are also listed below for convenience. 
 
-(Include stuff about printing topics, testing the LDA model here)
+### Storing to disk
 
-(Include saving of LDA Model from lda_main.py)
+At some point during its use, you may be interested in storing your NGOUnguidedLDA object to disk. This may be useful if you want to use any of the following at a later point: 
+* The LDA model itself
+* The word corpus used to create the LDA model (representing the "important" words for each project)
+* The training dictionary used to create the word corpus (containing words deemed important from the input data)
+* The processed version of the input text used for all of the above.
 
-For a thorough example of using the `NGOUnguidedLDA` Class, see this [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/UnguidedLDA_Notebook.ipynb).
-
-(Note: Add more info on how LDA itself works (even though abstracted in our code by Gensim Module) in "Implementation - Background ?)
+This can be done with the following command, where "clusterer" is what you named your object and "UnguidedLDAClusterer.joblib" is the filename or path of the file in which the clusterer will be stored. 
+```
+joblib.dump(clusterer, "UnguidedLDAClusterer.joblib")
+```
+For more detailed information on joblib.dump, please see the [JobLib Docs](https://joblib.readthedocs.io/en/latest/generated/joblib.dump.html).
 
 ### Functions
 
@@ -67,17 +93,17 @@ The `NGOUnguidedLDA` Class contains the following functions:
 
 `__init__(self, training_data)`: Creates our NGOUnguidedLDA object.
 
-`process_projects(self)`: 
+`process_projects(self)`: Returns a "processed" (see `preprocess_text` below) version of the training data.
 
 `create_training_dict(self, max_proportion, num_keep)`: Creates dictionary containing the most significant words appearing in the training data.
 
-`create_lda_model(self, num_topics, num_workers, tf_idf)`: 
+`create_lda_model(self, num_topics, num_workers, tf_idf)`: Builds our word corpus, then creates and trains the LDA Model.
 
-`print_lda_topics(self)`:
+`print_lda_topics(self)`: Prints out the top words for each topic in the LDA Model.
 
-`test_lda_model(self, testing_data, top_topics, words_per_topic)`:
+`test_lda_model(self, testing_data, top_topics, words_per_topic)`: Tests LDA Model by printing out the most likely topics for each project in our testing data. "Scores" indicate the probability of a project being part of that topic.
 
-The `UnguidedLDA.py` file also contains the function `preprocess_text(text)`, which will be used to break down text ...
+The `UnguidedLDA.py` file also contains the function `preprocess_text(text)`, which [tokenizes](https://nlp.stanford.edu/IR-book/html/htmledition/tokenization-1.html), [stems](https://en.wikipedia.org/wiki/Stemming), and removes [stop words](https://en.wikipedia.org/wiki/Stop_words) from a string of text.
 
 ## Application
 
