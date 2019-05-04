@@ -113,8 +113,10 @@ The `UnguidedLDA.py` file also contains the function `preprocess_text(text)`, wh
 
 ### Necessity of Clean Text
 
-(introduce suggestion / potential strategy of when to use clusterers vs classifiers)
+As noted above, we used a Project Summaries dataset to test this LDA implementation, as our attempts at topic creation with LDA were much more successful when "clean" text (i.e. the text was directly written) was used as opposed to scraped text from websites (which may sometimes have HTML Tags or other non-English words in the mix). Although this disparity may decrease organically with an improved text scraper, it seems fair to assume for now that clean text such as written Project Summaries would be the best choices for training/testing data for our clustering methods, LDA or otherwise.
 
 ### Possible Need for Guided / Semi-Supervised LDA
 
-(link Guided LDA article)
+While this implementation of Unguided LDA shows promise, it didn't quite give us the results we were looking for, both in terms of topic creation by the LDA model and the "testing" of the model by matching new projects to topics (which is part of why we began to look into clustering methods such as [Document Embeddings](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Document-Embeddings)). It's possible that while an Unguided LDA implementation can be effective at categorizing items at a fairly high level (e.g. categorizing unknown newspaper articles into broad categories such as Science, Politics, Finance, etc.), it might not be well-suited for the more specific categorization we were trying to achieve (i.e. finding topics _within_ the broader "topic" of NGOs), especially with a relatively limited set of data.
+
+For this reason, we began to look into a Guided or Semi-Supervised version of LDA, primarily based off of this [article](https://medium.freecodecamp.org/how-we-changed-unsupervised-lda-to-semi-supervised-guidedlda-e36a95f3a164). Although we were unable to get a working implementation based off of this article, this is definitely something interesting for Global Giving to look into in the future.
