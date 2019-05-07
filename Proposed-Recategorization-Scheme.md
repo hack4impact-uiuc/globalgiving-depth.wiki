@@ -33,4 +33,5 @@ As a corollary, 31% of the organizations had only a “who” category. This doe
 
 In this document<INSERT A LINK TO THE DOCUMENT>, we examined the probability of selecting a “Who They Support” category given that they have selected a “What They Do” category. In other words, organizations generally found it necessary to select at least one category from both groups in order to form an informative description of their purpose.
 
+[](https://i.imgur.com/8duLRAM.png)
 # TO BE FINISHED
