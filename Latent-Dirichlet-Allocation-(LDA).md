@@ -75,6 +75,17 @@ clusterer = NGOUnguidedLDA(training_data)
 
 For detailed information on how to use the NGOUnguidedLDA class, please refer to this [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/UnguidedLDA_Notebook.ipynb). The functions are also listed below for convenience. 
 
+Please note that since the NGOUnguidedLDA class was written with the `project_summaries` JSON in mind as the input data, some keys may need to be changed in the functions in order for the code to run (e.g. the user may need need to swap the "summary" key below for a "text" key depending on the input data).
+
+```
+for project_dict in self.training_data:
+    project_text = project_dict["summary"]
+    if project_text and detect(project_text) == "en":
+        processed_text = preprocess_text(project_text)
+        self.processed_projects.append(processed_text)
+return self.processed_projects
+```
+
 ### Storing to disk
 
 At some point during its use, you may be interested in storing your NGOUnguidedLDA object to disk. This may be useful if you want to use any of the following at a later point: 
