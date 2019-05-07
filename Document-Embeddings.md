@@ -130,5 +130,20 @@ def print_centroids(self, topn):
 
 ## Application
 
+(EXPAND ON THIS L8R)
+
+1 - Creating new topics, "discovering" old topics (or new organization of known topics)
+
+2 - Potentially classifying new docs via their position relative to the clusters
+
 ## Conclusions and findings
 
+(EXPAND ON THIS L8R)
+
+1 - Uncertainties
+* We've looked @ centroids to "describe" clusters, but had uncertainty regarding the "composition of clusters"; does this matter? (Aryn, expand!)
+* Unclear, indescribable Clusters (remember the "NGO / administrative" cluster?)
+* Ties (label as both clusters?); or org completely off map
+
+2 - Future Developments
+* New Datasets w/non-clean text
