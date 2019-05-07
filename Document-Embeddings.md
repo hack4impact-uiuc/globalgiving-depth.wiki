@@ -123,5 +123,8 @@ def print_centroids(self, topn):
         topn: int - top n words to print
         """
 ```
+
+## Application
+
 ## Conclusions and findings
 
