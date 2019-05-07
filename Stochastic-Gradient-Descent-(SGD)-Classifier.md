@@ -12,7 +12,7 @@
 ### Basic functionality
 In general, when using this classifier, you will want to do two main things: `fit` and `predict`.  `fit` trains the classifier so that it is prepared to predict themes for NGOs, while `predict` actually predicts the themes and returns the assignments and probabilities for each assignment.
 
-`fit` takes in data that will result from running `set_up_training_data` on a dataset of proper format (described below).  `predict` takes in data of the same format that `set_up_training_data` does.  We have provided [a sample dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/classification/data.json) of the format we specify for you to test/train the classifier on.
+`fit` takes in data that will result from running `set_up_training_data` on a dataset of proper format (described below).  `predict` takes in data of the same format that `set_up_training_data` does.  We have provided [a sample dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/classification/data.json) of the format we specify for you to test/train the classifier on.
 
 ```
 train_data, test_data = train_test_split(dataset, test_size=0.2, random_state=42)
@@ -22,7 +22,7 @@ classifier.fit(formatted_train_data)
 probabilities, predictions = classifier.predict(test_data)
 ```
 
-For an example of how to use this classifier, check out the [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/classification/SGD_example.ipynb) for more details.
+For an example of how to use this classifier, check out the [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/classification/SGD_example.ipynb) for more details.
 
 ### File structures
 The sample dataset that we provide is a JSON file with format:
