@@ -32,7 +32,7 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 
 #### Visualization with PCA
 
-#### N-Grams
+#### [N-Grams](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/N-grams)
 
 #### HTML Parser
 
