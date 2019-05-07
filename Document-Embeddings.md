@@ -1,6 +1,6 @@
 ## Summary
 
-Developed word embeddings, then visualization, augmented it with document embeddings which are also an extension of word embeddings, then visualized those. Kmean, centroids, 
+We first used a pretrained word vector model to represent a document as the normalized sum of all of the word vectors inside of it. We visualized these and observed no clear patterns. We then augmented this model using document embeddings to try to capture more semantic meaning. Once these were generated, we clustered them using K-means. Upon inspecting the centroids of these clusters, we found document embeddings did indeed improve the effectiveness of our model.
 
 ## Word Embeddings
 Our first implementation of document embeddings was with a naive implementation using word vectors. The python file is titled [WordVectors.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/processing/WordVectors.py) and some example implementation is in [document_vectors.ipynb](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb).
