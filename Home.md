@@ -33,7 +33,7 @@ The SGD algorithm
 
 ### Data Processing/Visualization:
 
-#### Visualization with PCA
+#### [Visualization with PCA](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Visualization-with-PCA-Matplotlib)
 
 #### [N-Grams](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/N-grams)
 
