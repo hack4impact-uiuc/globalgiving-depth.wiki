@@ -41,7 +41,7 @@ In order to use the NGOUnguidedLDA class, it may be necessary to use the NLTK Do
 
 ### Input Data
 
-The sample [dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/project_summaries.json) we used with our LDA implementation uses project summaries provided by NGOs; it is important to note that this dataset is an example of clean text as opposed to the "scraped" text from websites often used with our classifier algorithms (see Conclusions and Findings for further explanation).
+The sample [dataset](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/project_summaries.json) we used with our LDA implementation uses project summaries provided by NGOs; it is important to note that this dataset is an example of clean text as opposed to the "scraped" text from websites often used with our classifier algorithms (see Conclusions and Findings for further explanation).
 
 The data itself is in JSON format; see a snippet from the project summaries JSON below:
 
@@ -58,7 +58,7 @@ The data itself is in JSON format; see a snippet from the project summaries JSON
 ]
 ```
 
-As demonstrated in [lda_main.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/lda_main.py), sklearn's `train_test_split()` can be easily used to split the input data between `training_data` and `testing_data`. 
+As demonstrated in [lda_main.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/lda_main.py), sklearn's `train_test_split()` can be easily used to split the input data between `training_data` and `testing_data`. 
 
 ```
 with open("project_summaries.json", "r") as datafile:
@@ -73,7 +73,7 @@ Our `NGOUnguidedLDA` object will be created by passing in `training_data` (obtai
 clusterer = NGOUnguidedLDA(training_data)
 ```
 
-For detailed information on how to use the NGOUnguidedLDA class, please refer to this [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/final_handoff/clustering/UnguidedLDA_Notebook.ipynb). The functions are also listed below for convenience. 
+For detailed information on how to use the NGOUnguidedLDA class, please refer to this [Jupyter Notebook](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/UnguidedLDA_Notebook.ipynb). The functions are also listed below for convenience. 
 
 ### Storing to disk
 
