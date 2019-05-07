@@ -31,7 +31,7 @@ We are defining a “who” category as either Children, Women and Girls, or Ani
 
 As a corollary, 31% of the organizations had only a “who” category. This does not provide much information as to what an organization does, which supports the idea that a “who” and “what” category are both necessary for meaningful classification.
 
-In this document<INSERT A LINK TO THE DOCUMENT>, we examined the probability of selecting a “Who They Support” category given that they have selected a “What They Do” category. In other words, organizations generally found it necessary to select at least one category from both groups in order to form an informative description of their purpose.
+In this [document](https://docs.google.com/spreadsheets/d/1qR6W6D5cjbnrrZTFJ47MQ4vukc2zMGlqiWCs78f3d0Y/edit?usp=sharing), we examined the probability of selecting a “Who They Support” category given that they have selected a “What They Do” category. In other words, organizations generally found it necessary to select at least one category from both groups in order to form an informative description of their purpose.
 
 ![](https://i.imgur.com/8duLRAM.png)
 # TO BE FINISHED
