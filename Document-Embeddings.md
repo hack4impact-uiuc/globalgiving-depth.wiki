@@ -52,6 +52,8 @@ def visualize(self, vector_labels: list):
         """
 ```
 ## Document Embeddings
+Our second, more comprehensive, implementation is using Gensim's Doc2Vec model. The python file is titled [DocumentEmbeddings.py](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/DocumentEmbeddings.py) and some example implementation is in [document_vectors.ipynb](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb) with analysis in [centroid_analysis.ipynb](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb).
+
 ### Doc2Vec
 We used Gensim's Doc2Vec to create document vectors for each document in the dataset. Doc2Vec document vectors are numeric representations of the document of words.
 
