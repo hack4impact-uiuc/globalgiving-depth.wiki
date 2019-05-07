@@ -19,7 +19,7 @@ The `get_word_vectors` method creates naive document vectors from the dataset. F
 
 The `reduce_word_vectors` method uses PCA to reduce the matrix of document vectors generated to two dimensions for ease of visualization. The parameters are a list of word vectors and the number of components to reduce to (the default is 2). This outputs a feature matrix and explained variance for use in visualization.
 
-```
+```python
 def reduce_word_vectors(self, vectors: list, pca_components=2):
         """
         Perform dimensionality reduction on feature matrix using PCA.
@@ -36,7 +36,7 @@ def reduce_word_vectors(self, vectors: list, pca_components=2):
 
 The `visualize` method uses Matplotlib to generate graphs. It takes one parameter: a list of vector labels. This is used in coloring the documents for plotting. Additionally, an explained variance vs. dimensions graph is plotted.
 
-```
+```python
 def visualize(self, vector_labels: list):
         """
         Plots the reduced matrix of document embeddings using MatPlotLib.
@@ -56,7 +56,7 @@ We used Gensim's Doc2Vec to create document vectors for each document in the dat
 In the initialization of a DocumentEmbeddings object, a file path `data_file` is provided. This is loaded as the dataset. This file must have a list of objects with a "summary" text field.
 
 The `train` method creates Doc2Vec document vectors from the dataset. There are a few optional parameters that can be customized.
-```
+```python
 def train(self, vector_size=100, window=10, min_count=500,
               workers=1000, dm=1, alpha=0.025, min_alpha=0.001,
               epochs=1, start_alpha=0.002, end_alpha=-0.016):
@@ -91,7 +91,7 @@ The goals is to then label these clusters and use them as a basis to compare new
 
 Within the DocumentEmbeddings Class, there is a `cluster` method that takes in one argument, `n_clusters`, which specifies the number of K-Means clusters. This method will use the scikit-learn KMeans algorithm to create a KMeans model.
 
-```
+```python
 def cluster(self, n_clusters=14):
         """
         Cluster document vectors using k-means
@@ -104,7 +104,7 @@ def cluster(self, n_clusters=14):
 
 Using the KMeans model, we can then get the centroids (center of each cluster). The `get_centroids` method returns these centroids.
 
-```
+```python
 def get_centroids(self):
         """
         Get centroids (center of each cluster) from the KMeans model
@@ -115,7 +115,7 @@ def get_centroids(self):
 
 We can also print the top `n` words from each centroid using the `print_centroids` method.
 
-```
+```python
 def print_centroids(self, topn):
         """
         Print top n words from each centroid from the KMeans model
