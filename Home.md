@@ -30,7 +30,7 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 
 ### Data Processing/Visualization:
 
-#### Visualization with PCA
+#### [Visualization with PCA](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Visualization-with-PCA-Matplotlib)
 
 #### [N-Grams](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/N-grams)
 
