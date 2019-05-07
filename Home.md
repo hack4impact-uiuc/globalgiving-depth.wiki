@@ -17,7 +17,7 @@ Along with the many algorithms we provide in this repo, we also spent some time 
 Classification algorithms are one way to characterize the work of unknown, new NGOs. By feeding in summary text of an NGO to a properly trained classifier model, you can obtain a set of categories that describes that NGO with some degree of accuracy.
 
 #### [Stochastic Gradient Descent Classifier](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Stochastic-Gradient-Descent-(SGD)-Classifier)
-The SGD algorithm
+The SGD algorithm 
 
 #### [Bag of Words Classifier](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Bag-of-Words-(BOW)-Classifier)
 
