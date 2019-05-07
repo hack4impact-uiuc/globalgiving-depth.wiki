@@ -3,6 +3,8 @@
 Developed word embeddings, then visualization, augmented it with document embeddings which are also an extension of word embeddings, then visualized those. Kmean, centroids, 
 
 ## Word Embeddings
+Our first implementation of document embeddings was with a naive implementation using word vectors. The python file is titled [WordVectors.py[(https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/processing/WordVectors.py).
+
 In the initialization of a WordVectors object, a file path `data_file` is provided. This file must have a list of objects with "summary" and 
 "theme" text fields. This is loaded as the dataset. Then the word embedding model [en_core_web_lg](https://spacy.io/models/en#en_core_web_lg) is loaded from [spacy](https://spacy.io/).
 
