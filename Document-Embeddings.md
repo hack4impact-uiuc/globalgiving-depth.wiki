@@ -8,7 +8,7 @@ In the initialization of a WordVectors object, a file path `data_file` is provid
 
 The `get_word_vectors` method creates naive document vectors from the dataset. First, the text is processed using the `get_words` helper function which lowercases all the words and removes all non-letter characters. Additionally, it also removes stopwords using the `remove_stopwords` function from [gensim.parsing.preprocessing](https://radimrehurek.com/gensim/parsing/preprocessing.html). Then using the loaded word_embedding model, word vectors are created and summed to make naive document vectors. These are also normalized.
 
-```
+```python
  def get_word_vectors(self):
         """
         Creates naive document vectors by summing all word
