@@ -90,4 +90,4 @@ Each theme is given an index, and each array in targets corresponds with a url a
 `get_target_map(self)`: Returns the mapping of theme names to indices.
 
 ## Application
-GlobalGiving can leverage this classifier to be an indicator or the themes an NGO will likely have, based on the probability score and predicted labels returned by `predict`.  While the f1 scores at the moment may not indicate this classifier is excellent, this can still be used to see what an NGO generally does, or what it does with a high probability.
+GlobalGiving can leverage this classifier to be an indicator or the themes an NGO will likely have, based on the probability score and predicted labels returned by `predict`.  While the f1 scores at the moment may not indicate this classifier is excellent, this can still be used to see what an NGO generally does, or what it does with a high probability.  This classifier also has the advantage of being able to train and predict on an arbitrary set of labels - not just the current ones used by GlobalGiving.
