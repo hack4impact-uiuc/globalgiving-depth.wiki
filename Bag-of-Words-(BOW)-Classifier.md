@@ -23,16 +23,24 @@ Using that dictionary, we could then classify organizations using the algorithm.
 
 ### Methods
 `get_words(text)`: Cleans raw text from websites.
+
 `set_up_training_data(dataset)`: Prepares a dataset to be fit to the classifier.
 
 BOWClassifier:
 `__init__(self, train_data: dict, dict_data: dict)` : Initializes the classifier, loading training data and dictionary
+
 `predict_set(self, testing_data: dict)` : Predicts a given set of organizations
+
 `save_predictions(self, output_file: str)` : Saves the predictions made into a json file
+
 `load_predictions(self, predictions: dict)` : Loads predictions from a file into the classifier
+
 `get_predictions(self)`: Returns the currently stored/made predictions
+
 `predict_org(self, text: str)` : Predicts a single organization based off a given test
+
 `get_f1_score(self)`: Returns the f1 score of the classifier for a given dataset
+
 `load_targets(self, target_data: dict)` : Loads testing targets to test accuracy of BOW
 
 ## Important note:
