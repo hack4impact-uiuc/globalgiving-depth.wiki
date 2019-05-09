@@ -25,7 +25,7 @@ Organizations choose from these themes:
 
 We were given a collection of 6,544 labelled non-profit organizations following the old categorization schema. As we started classifying the data and also through inspection of individual NGOs we found some key trends:
 
-#### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; There are many organizations that have both a “who they support” and a “what they do” categorization.
+#### There are many organizations that have both a “who they support” and a “what they do” categorization.
 
 We are defining a “who” category as either Children, Women and Girls, or Animals. This corresponds to who a nonprofit organization serves. Through an analysis of 3,653 organizations, we found that 83% of organizations had a “who” category, with 52% of organizations having a “who” and “what” category. The “what” categories are all the other categories including Education, Health, and Environment.
 
