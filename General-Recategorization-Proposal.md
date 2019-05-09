@@ -39,4 +39,52 @@ In this [document](https://docs.google.com/spreadsheets/d/1qR6W6D5cjbnrrZTFJ47MQ
 
 ### If similar organizations do not select both a “who they support” and a “what they do”, they may end up selecting very different categories.
 
+[This](https://www.algohar.org/) non-profit seems to focus on providing education, healthcare, and overall welfare mainly to mainly to children.  They selected the “education” and “health” categories when applying to GlobalGiving, meaning they only selected “what they do” categories.
+
+[This](https://www.facebook.com/pg/BoyChildInitiative/) non-profit focuses on giving male children educational and development opportunities.  They selected the “children” category, which is only from “who they support”.
+
+Both organizations have incredibly similar objectives, so it should follow that they are classified similarly - but they have no overlapping categories, as one chose to only select “what they do” categories, while the other only selected from “who they support”.
+
+### Among the “what they do” categories, conditional probabilities suggest that some categories could be represented with a hierarchical relationship.
+
+Here are the examples we found from this [analysis](https://drive.google.com/file/d/1Z1AhoaTtBQAA6A3dmO4kkcBC33yFK5Ve/view?usp=sharing):
+* If **Microfinance** was picked, **Economic Development** was often picked
+  * P(Economic Development | Microfinance) = **.83**
+* If **Democracy & Governance** was picked, **Human Rights** was often picked
+  * P(Human Rights | Democracy and Governance) = **.82**
+* If **LGBTQAI+** was picked, **Human Rights** was often picked
+  * P(Human Rights | LGBTQAI+) = **.86**
+* If **Disaster Recovery** was picked, **Humanitarian Asst.** was often picked
+  * P(Humanitarian Assistance | Disaster Recovery) = **.64**
+* If **Hunger** was picked, **Humanitarian Asst.** was often picked
+  * P(Humanitarian Assistance | Hunger) = **.56**
+* If **Climate Change** was picked, **Environment** was often picked
+  * P(Environment | Climate Change) = **.88**
+
+## Objectives
+
+Create a categorization schema that:
+* Provides more informative classifications
+* Provides more specific classifications
+* Is easy to understand by organizations vetting into Global Giving
+
+## Proposal
+
+We propose a revised categorization scheme with the following changes:
+* Splitting categories into two groups: 
+   * “Who They Serve”
+   * “What They Do”
+* Add:
+   * Senior Citizens to “Who They Serve”
+   * Preservation to “Who They Serve?”
+* Merge:
+   * Climate Change + Environment -> Environment
+
+### Revised Categorization Scheme
+Select at least one from the “Who They Support” group. 
+Select at least one from the “What They Do” category.
+
+![](https://imgur.com/a/cFPom4g)
+![](https://imgur.com/a/f2yexmE)
+
 # TO BE FINISHED
