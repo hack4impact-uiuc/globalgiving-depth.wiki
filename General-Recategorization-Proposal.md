@@ -68,7 +68,7 @@ Create a categorization schema that:
 * Provides more specific classifications
 * Is easy to understand by organizations vetting into Global Giving
 
-## Proposal
+# Proposal
 
 We propose a revised categorization scheme with the following changes:
 * Splitting categories into two groups: 
@@ -80,7 +80,7 @@ We propose a revised categorization scheme with the following changes:
 * Merge:
    * Climate Change + Environment -> Environment
 
-### Revised Categorization Scheme
+## Revised Categorization Scheme
 Select at least one from the “Who They Support” group.
  
 Select at least one from the “What They Do” category.
@@ -88,7 +88,7 @@ Select at least one from the “What They Do” category.
 ![](https://i.imgur.com/4a1TNgz.png)
 ![](https://i.imgur.com/4g4Wb52.png)
 
-### Clarifications on Implementation
+## Clarifications on Implementation
 
 * An organization must select at least 1 “Who” and at least 1 “What.” 
 * Parents in hierarchies can be selected without any children being chosen (e.g. you can choose People without necessarily choosing any of the 3 below it)  
@@ -98,5 +98,43 @@ Select at least one from the “What They Do” category.
 * Design Consideration 2: One way to make this easy to fill out for organizations would be to have the full picture visible from the beginning, but have portions that don’t need to be filled out yet “grayed out”
    * Example: At the top, user selects from People, Animals, Preservation, while the rest of the scheme is grayed out. If the user selects People, its 3 children become selectable, as does the “What” category (now that the user has selected at least one from “Who”).
 
+## Added/Deleted Categories
+### Who Section:
+
+* People (Added)
+   * Not all organizations will select Children or Women & Girls, so this “umbrella” category will help ensure we always have a general representation of who the organization is serving
+   * As noted above, an organization could either select People or select both People and Children. However, they cannot select Children without selecting People.
+* Senior Citizens (Added)
+* Preservation (Added)
+   * This could be replaced with “Environmental Preservation”
+      * Most examples of “Preservation” we found or could come up with that didn’t fall under Environmental Preservation were based on the preservation of human culture or were built exclusively for humans (e.g. museums), and could thus easily fall under “People”
+   * This could also simply be replaced with a “Neither” category
+
+### What Section:
+
+* Climate Change (Removed) 
+   * If Climate Change was selected, Environment was almost always also selected; P(Environment | Climate Change) = .88, while P(Climate Change | Environment) = .45.
+   * However, if keeping this category is desired, it could be placed as a “child” of Environment
+* New categories may be needed in the “What” section, although we have not been able to pinpoint new ones thus far
+   * Progress is forthcoming with clustering by word/document embeddings
+
+## Algorithm Improvements Under Proposed Scheme
+
+With the proposed categorization schema, we can improve classification algorithms, which would be useful in better understanding organizations that are not yet in GlobalGiving’s network. By classifying organizations in a hierarchical structure separating distinct subsets of categories, classification algorithms can be improved to be both more accurate and precise by classifying multiple, smaller subsets of classifications defining an organization. 
+
+Furthermore, the hierarchical structure allows algorithms to better leverage statistical trends between categories to better classify organizations. This schema can improve classification between subsets of categories. For example, if an organization was to select “Animals” as a “who”, it is also statistically more likely to select “Health” (P(Health | Animals) = 0.54) or “Environment” (P(Environment | Animals) = 0.66) , rather than “LGBTQAI+” (P(LGBTQAI+ | Animals) = 0). This statistical trend could be reflected in classification algorithms like Naive-Bayes to develop a bias towards classifying likely paired categories together and avoiding irrelevant ones based off real-world statistical probabilities. In addition, this schema can improve classification within subsets of categories. For example, if an organization was to select “Microfinance” as a “what”, it is also likely to select “Economic Development,” (P(Microfinance | Economic Development) = 0.83) rather than “Sport” (P(Microfinance | Sport) = 0.18).
+
+In summary, the revised categorization schema will allow classification algorithms to better leverage statistical trends both between and within subsets of classifications.
+
+## Ideas for Further Improvement of Scheme
+
+* Adding categories to address all possible fields of service (e.g. preservation, housing -  break up some larger categories)
+   * We are in the process of exploring document embeddings and their potential to cluster documents precisely
+* Simplify language of category names
+
+## Appendix
+[Percentage and count of "who" categories given "what" categories](https://drive.google.com/file/d/1apSzxluOFMtHNO_vf5E63bTLO298TNox/view?usp=sharing)
+
+[Probability of paired categories](https://drive.google.com/file/d/1Z1AhoaTtBQAA6A3dmO4kkcBC33yFK5Ve/view?usp=sharing)
 
 # TO BE FINISHED
