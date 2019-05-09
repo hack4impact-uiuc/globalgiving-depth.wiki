@@ -45,7 +45,7 @@ Most processing was involved with obtaining data and seeing what it looked like,
 
 * #### [N-Grams](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/N-grams)
 
-* #### HTML Parser
+* #### [HTML Parser](/processing)
 
 ***
 
