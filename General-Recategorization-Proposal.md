@@ -136,5 +136,3 @@ In summary, the revised categorization schema will allow classification algorith
 [Percentage and count of "who" categories given "what" categories](https://drive.google.com/file/d/1apSzxluOFMtHNO_vf5E63bTLO298TNox/view?usp=sharing)
 
 [Probability of paired categories](https://drive.google.com/file/d/1Z1AhoaTtBQAA6A3dmO4kkcBC33yFK5Ve/view?usp=sharing)
-
-# TO BE FINISHED
