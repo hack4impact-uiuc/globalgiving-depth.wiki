@@ -48,8 +48,6 @@ Most processing was involved with obtaining data and seeing what it looked like,
 
 * #### [HTML Parser](/processing)
 
-***
-
 ## Conclusions
 
 Include, $\forall$ sections of the approaches, suggestions on ways to move forward.
