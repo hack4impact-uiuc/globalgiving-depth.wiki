@@ -21,6 +21,20 @@ In our implementation, we generated a dictionary by web-scraping text from each 
 
 Using that dictionary, we could then classify organizations using the algorithm. To test it's accuracy, we used Global Giving's dataset and did a 80/20 split of 80% of the organizations being used to train the dictionary and the remaining 20% to test classification on.
 
+### Methods
+`get_words(text)`: Cleans raw text from websites.
+`set_up_training_data(dataset)`: Prepares a dataset to be fit to the classifier.
+
+BOWClassifier:
+`__init__(self, train_data: dict, dict_data: dict)` : Initializes the classifier, loading training data and dictionary
+`predict_set(self, testing_data: dict)` : Predicts a given set of organizations
+`save_predictions(self, output_file: str)` : Saves the predictions made into a json file
+`load_predictions(self, predictions: dict)` : Loads predictions from a file into the classifier
+`get_predictions(self)`: Returns the currently stored/made predictions
+`predict_org(self, text: str)` : Predicts a single organization based off a given test
+`get_f1_score(self)`: Returns the f1 score of the classifier for a given dataset
+`load_targets(self, target_data: dict)` : Loads testing targets to test accuracy of BOW
+
 ## Important note:
 In this current implementation, bag of words predicts the 6 highest scored themes to give a broad understanding of the organizations mission, as well as the highest f1 score. Ultimately, this number is arbitrary and can be changed. Several methods were tested to predict themes, including predicting themes scored higher than an arbitrary mathematically calculated threshold or themes containing a percentage of relevant words higher than an arbitrary threshold (ex. 50% or more of words being from education). However, these proved to be ineffective as they either produced a poor f1 score or were simply to difficult to produce consistent f1 scores.
 
