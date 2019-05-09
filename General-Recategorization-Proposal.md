@@ -1,4 +1,3 @@
-# THIS IS UNIFINISHED
 ## Summary
 
 As we started classifying NGOs based on text from their websites, we found many anecdotal instances where the work of two NGOs might be very similar, but their self-selected categorizations were different. We uncovered significant trends in the dataset that inform potential solutions. In this document we analyze these trends and propose a revised categorization scheme that would help solve our initial problem of categorizing unknown organizations. Our hope is to help GlobalGiving in vetting new organizations and to better understand the breadth of NGOs that are out there.
@@ -11,7 +10,6 @@ The key premises of this proposal are as follows:
 
 Organizations choose from these themes:
 
-|                      |                          |
 |----------------------|--------------------------|
 | Children             | Animals                  |
 | Women and Girls      | Arts and Culture         |
