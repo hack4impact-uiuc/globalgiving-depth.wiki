@@ -84,7 +84,7 @@ We propose a revised categorization scheme with the following changes:
 Select at least one from the “Who They Support” group. 
 Select at least one from the “What They Do” category.
 
-![](https://imgur.com/a/cFPom4g)
-![](https://imgur.com/a/f2yexmE)
+![](https://i.imgur.com/cFPom4g.png)
+![](https://i.imgur.com/f2yexmE.png)
 
 # TO BE FINISHED
