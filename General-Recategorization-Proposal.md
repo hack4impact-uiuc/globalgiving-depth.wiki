@@ -81,10 +81,22 @@ We propose a revised categorization scheme with the following changes:
    * Climate Change + Environment -> Environment
 
 ### Revised Categorization Scheme
-Select at least one from the “Who They Support” group. 
+Select at least one from the “Who They Support” group.
+ 
 Select at least one from the “What They Do” category.
 
 ![](https://i.imgur.com/4a1TNgz.png)
 ![](https://i.imgur.com/4g4Wb52.png)
+
+### Clarifications on Implementation
+
+* An organization must select at least 1 “Who” and at least 1 “What.” 
+* Parents in hierarchies can be selected without any children being chosen (e.g. you can choose People without necessarily choosing any of the 3 below it)  
+   * The converse is not true
+* Design Consideration 1: Visible checkbox on every category. 
+   * This will make it more intuitive that it is OK to select a parent in a hierarchy and not select any of its children
+* Design Consideration 2: One way to make this easy to fill out for organizations would be to have the full picture visible from the beginning, but have portions that don’t need to be filled out yet “grayed out”
+   * Example: At the top, user selects from People, Animals, Preservation, while the rest of the scheme is grayed out. If the user selects People, its 3 children become selectable, as does the “What” category (now that the user has selected at least one from “Who”).
+
 
 # TO BE FINISHED
