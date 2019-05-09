@@ -9,7 +9,7 @@ The key premises of this proposal are as follows:
 ## Current Categorization Scheme
 
 Organizations choose from these themes:
-
+|                      |                          |
 |----------------------|--------------------------|
 | Children             | Animals                  |
 | Women and Girls      | Arts and Culture         |
