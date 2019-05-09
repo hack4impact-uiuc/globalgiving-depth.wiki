@@ -36,4 +36,7 @@ In this [document](https://docs.google.com/spreadsheets/d/1qR6W6D5cjbnrrZTFJ47MQ
 ![](https://i.imgur.com/8duLRAM.png)
 
 ![](https://i.imgur.com/lyHzw4V.jpg)
+
+### If similar organizations do not select both a “who they support” and a “what they do”, they may end up selecting very different categories.
+
 # TO BE FINISHED
