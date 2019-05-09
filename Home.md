@@ -10,8 +10,9 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 
 ## Approaches
 
-#### [General Recategorization Proposal](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme)
 Along with the many algorithms we provide in this repo, we also spent some time developing a new categorization scheme that takes into account statistic trends in the data and implements mechanisms which enforce consistency of these trends. This idea came about in trying to imagine an ideal categorization scheme for classifying new NGOs.
+
+* #### [General Recategorization Proposal](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme)
 
 ***
 
