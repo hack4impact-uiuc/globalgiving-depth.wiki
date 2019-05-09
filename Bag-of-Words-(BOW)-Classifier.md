@@ -26,7 +26,8 @@ Using that dictionary, we could then classify organizations using the algorithm.
 
 `set_up_training_data(dataset)`: Prepares a dataset to be fit to the classifier.
 
-BOWClassifier:
+Class methods:
+
 `__init__(self, train_data: dict, dict_data: dict)` : Initializes the classifier, loading training data and dictionary
 
 `predict_set(self, testing_data: dict)` : Predicts a given set of organizations
