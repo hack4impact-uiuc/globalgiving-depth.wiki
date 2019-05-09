@@ -69,7 +69,7 @@ Each theme is given an index, and each array in targets corresponds with a url a
 ### Functions
 `get_words(text)`: Cleans raw text from websites.
 
-`set_up_training_data(dataset, outfile_name)`: Prepares a dataset to be fit to the classifier.
+`set_up_training_data(dataset)`: Prepares a dataset to be fit to the classifier.
 
 `save_classifier(obj, filename)`: Saves the classifier.
 
