@@ -13,12 +13,16 @@ In late 2018, Hack4Impact provided a solution for GlobalGiving which obtained ba
 #### [General Recategorization Proposal](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Proposed-Recategorization-Scheme)
 Along with the many algorithms we provide in this repo, we also spent some time developing a new categorization scheme that takes into account statistic trends in the data and implements mechanisms which enforce consistency of these trends. This idea came about in trying to imagine an ideal categorization scheme for classifying new NGOs.
 
+***
+
 ### Classification:
 Classification algorithms are one way to characterize the work of unknown, new NGOs. By feeding in summary text of an NGO to a properly trained classifier model, you can obtain a set of categories that describes that NGO with some degree of accuracy.
 
 #### [Stochastic Gradient Descent Classifier](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Stochastic-Gradient-Descent-(SGD)-Classifier)
 
 #### [Bag of Words Classifier](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Bag-of-Words-(BOW)-Classifier)
+
+***
 
 ### Clustering:
 Clustering algorithms offer the possibility of generating 
@@ -31,6 +35,8 @@ Clustering algorithms offer the possibility of generating
 
 #### [Expectation Maximization](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Expectation-Maximization)
 
+***
+
 ### Data Processing/Visualization:
 
 #### [Visualization with PCA](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Visualization-with-PCA-Matplotlib)
@@ -38,6 +44,8 @@ Clustering algorithms offer the possibility of generating
 #### [N-Grams](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/N-grams)
 
 #### HTML Parser
+
+***
 
 ## Conclusions
 
