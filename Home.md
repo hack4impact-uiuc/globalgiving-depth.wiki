@@ -25,20 +25,21 @@ Classification algorithms are one way to characterize the work of unknown, new N
 ***
 
 ### Clustering:
-Clustering algorithms offer the possibility of generating 
+Clustering algorithms offer the possibility of generating new sets of categories, or better understanding of the connections and similarities between NGOs. K-Means with Document Embeddings seem to be the most promising initiative in this category.
 
 * #### [Document Embeddings](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Document-Embeddings)
 
 * #### [Unsupervised Latent Dirichlet Allocation (LDA)](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Latent-Dirichlet-Allocation-(LDA))
 
 * #### Guided LDA
-We attempted to design a Semi-Supervised LDA algorithm based on an article published online, but were unable to get the code to run. Here is the [article]() for reference.
+We attempted to design a Semi-Supervised LDA algorithm based on an article published online, but were unable to get the code to run. Here is the [article](https://medium.freecodecamp.org/how-we-changed-unsupervised-lda-to-semi-supervised-guidedlda-e36a95f3a164) for reference.
 
 * #### [Expectation Maximization](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Expectation-Maximization)
 
 ***
 
 ### Data Processing/Visualization:
+Most processing was involved with obtaining data and seeing what it looked like, along with getting it into a form we could analyze. Preprocessing like TF-IDF scoring and count vectorizing are not included here, but stock SKLearn preprocessors were used in many algorithms.
 
 * #### [Visualization with PCA](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Visualization-with-PCA-Matplotlib)
 
