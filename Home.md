@@ -50,6 +50,13 @@ Most processing was involved with obtaining data and seeing what it looked like,
 
 ## Conclusions
 
+### Classification
+
+The general consensus among our team is that classification with current data/category sets is not especially useful. Our classifiers yield a maximum F1 score of 0.67 in tests, which is not accurate enough to provide significant value. The SGD Classifier depends on an Scikit-Learn implementation of SGD, which is already as optimized as it can be by very smart people - so any improvements will have to come from the categorization scheme or larger/cleaner datasets.
+
+The SGD Classifier can be trained on any arbitrary set of labels, so its performance depends on the predictability of an NGO's categories given its summary text. So improvements in performance can be achieved with either cleaner text, or more predictable/consistent categories. The Bag of Words classifier's performance, however, depends mostly on the word dictionaries provided to it, which can be built and rebuilt in many ways (it is hard to say what approach for this is best). Moving forward - we provide classifiers in this repository with the intent that they could be used on future datasets, ones that are cleaner (than the [project summaries dataset](/clustering/project_summaries.json)) or have different label sets (such as the labels specified in the [recategorization scheme](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/General-Recategorization-Proposal)).
+
+
 Include, $\forall$ sections of the approaches, suggestions on ways to move forward.
 Talk about new/data-driven categories
 Idk exactly what else, but what did we learn?
