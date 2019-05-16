@@ -74,7 +74,7 @@ This was a very interesting and difficult problem to address - we did not find a
 
 We anticipate that GlobalGiving could expand on this work by using the recategorization scheme proposal as a guideline to developing a new categorization scheme, should they deem it necessary. Developing and implementing such a scheme would most likely improve classification to a point where we could classify all unknown NGOs, so long as we had their website URL. The exact value of an acceptable classification accuracy is up to GlobalGiving, but we recommend an F1-Score > 0.9 as a guideline for 'informative classification'.
 
-The development of this scheme would be an involved process, as the process of generating a new set of categories would be informed not only by the logical structure of the data as provided by clustering, but also the needs of GlobalGiving's users and NGOs too. Balancing these constraints would require some human labor. It is our hope that the provided clustering algorithms could be used as tools to aid this process, though we are aware that they will not solve the whole process themselves.
+The development of this scheme would be an involved process, as the process of generating a new set of categories would be informed not only by the logical structure of the data as provided by clustering, but also the needs of GlobalGiving's users and NGOs. Balancing these constraints would require some human labor and critical thought. It is our hope that the provided clustering algorithms could be used as tools to aid this process, though we are aware that they will not solve the whole process themselves.
 
 ## Past Presentation Slides
 
