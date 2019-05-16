@@ -53,3 +53,8 @@ Most processing was involved with obtaining data and seeing what it looked like,
 Include, $\forall$ sections of the approaches, suggestions on ways to move forward.
 Talk about new/data-driven categories
 Idk exactly what else, but what did we learn?
+
+## Past Presentation Slides
+
+* [Mid-term 'MVP' Presentation](https://docs.google.com/presentation/d/12qNduGngTA_LBAdfQkTSRn3tX354Hf9HLmgtVC0U8gQ/edit?usp=sharing)
+* [Final Presentation](https://docs.google.com/presentation/d/1-XTT2tQwdzcq8Ha38363XtdUmxSrkAbbNkdSyy-1mpo/edit?usp=sharing)
