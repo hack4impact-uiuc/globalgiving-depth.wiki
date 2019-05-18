@@ -1,3 +1,0 @@
-## Summary
-
-Though visualization is not a functional component of our clustering and classifying algorithms, it is integral to interpreting the result which come of these processes. Visualizing word embeddings can be difficult to visualize as they often have hundreds of dimensions to account for; consequently, reducing the dimensionality of each vector to two dimensions allows it to be plotted on a simple cartesian plane.
