@@ -5,10 +5,10 @@ Though visualization is not a functional component of our clustering and classif
 ### Process
 
 1. Samples are generated. Keep track of the labels for each.
-2. Normalize the variance, then perform PCA. An overview of what PCA does:
-    a. Shift data by mean, center around zero
-    b. Perform singular value decomposition to find eigenvalues of data
-    c. Reconstruct the dataset using the number of requested singular values (in this case, two).
+2. Normalize the variance, then perform PCA. A brief overview of what PCA does:
+    1. Shift data by mean, center around zero
+    2. Perform singular value decomposition to find eigenvalues of data
+    3. Reconstruct the dataset using the number of requested singular values (in this case, two).
 3. Plot each group of points. We draw from a list of 20 somewhat distinct colors to differentiate groups.
 4. Plot the explained variance.
 
