@@ -11,4 +11,6 @@ Though visualization is not a functional component of our clustering and classif
 
 ### Example
 
+This example demonstrates the results of creating 100 dimensional document vectors from project summaries, reducing those vectors, then plotting them. The code which generates this figure can be found [here](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb).
+
 ![plot example](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/images/plot.png)
