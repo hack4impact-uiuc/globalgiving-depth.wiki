@@ -42,7 +42,7 @@ We attempted to design a Semi-Supervised LDA algorithm based on an article publi
 ### Data Processing/Visualization:
 Most processing was involved with obtaining data and seeing what it looked like, along with getting it into a form we could analyze. Preprocessing like TF-IDF scoring and count vectorizing are not included here, but stock SKLearn preprocessors were used in many algorithms.
 
-* #### [Visualization with PCA](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Visualization-with-PCA-Matplotlib)
+* #### [Visualization with PCA](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/Visualization)
 
 * #### [N-Grams](https://github.com/hack4impact-uiuc/globalgiving-depth/wiki/N-grams)
 
