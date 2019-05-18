@@ -11,4 +11,4 @@ Though visualization is not a functional component of our clustering and classif
 
 ### Example
 
-!(plot example)[https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/images/plot.png]
+![plot example](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/images/plot.png)
