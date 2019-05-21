@@ -140,11 +140,9 @@ Once clusters are either prescribed or attained algorithmically, we can attempt 
 
 In the process of inspecting the clusters we obtained from the described method, we made the assumption that the centroid of a cluster can describe the documents which compose the cluster. We do not have a precise way to describe the variance within a cluster (given they can be overlapping or poorly formed), nor do we have a precise method to understand what the composition of a cluster implies about the relatedness of documents corresponding to vectors in the cluster.
 
-* Unclear, indescribable Clusters (remember the "NGO / administrative" cluster?)
+Among the clusters found in the nonprofit summaries dataset ([one](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb), [two](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb)), there are usually several very well defined clusters such as an education group, a human rights group, and a disaster recovery group. There are also ambiguous clusters. At times these can be duplicates of other clusters, descriptions of seemingly random topics, or even find patterns we were not expecting such as a cluster described by words all relating to the business/administration aspects of a nonprofit.
 
-Among the clusters found in the nonprofit summaries dataset ([one](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb), [two](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb))
-
-* Ties (label as both clusters?); or org completely off map
+Another source of uncertainty in this model is nonprofits which fall on the border between two clusters. How does this data point get described? Is it simply assigned to the nearest cluster? If it is truly ambiguous, is it part of both clusters, or neither? These questions remain unanswered for document vectors, along with what it means for a vector to be an outlier.
 
 ### Future Developments
 
