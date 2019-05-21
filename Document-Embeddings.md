@@ -130,15 +130,11 @@ def print_centroids(self, topn):
 
 ## Application
 
-(EXPAND ON THIS L8R)
+Given the findings that clustering document embeddings creates clusters of documents with similar semantic meanings, we can extend this method to draw topics from datasets themselves. By inspecting a dataset of nonprofit text, once this dataset is rendered into document vectors and clustered, the resulting clusters can represent some patterns within the group of organization, drawing natural categories.
 
-1 - Creating new topics, "discovering" old topics (or new organization of known topics)
-
-2 - Potentially classifying new docs via their position relative to the clusters
+Once clusters are either prescribed or attained algorithmically, we can attempt classification. Each cluster has a centroid, or a vector which represents the center of the cluster. Assuming that the distance from any given vector and a centroid indicates how closely that vector is related to that centroid's cluster, we can classify bodies of text by generating the document vector and comparing it to existing centroids.
 
 ## Conclusions and findings
-
-(EXPAND ON THIS L8R)
 
 1 - Uncertainties
 * We've looked @ centroids to "describe" clusters, but had uncertainty regarding the "composition of clusters"; does this matter? (Aryn, expand!)
