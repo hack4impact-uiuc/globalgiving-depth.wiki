@@ -140,10 +140,12 @@ Once clusters are either prescribed or attained algorithmically, we can attempt 
 
 In the process of inspecting the clusters we obtained from the described method, we made the assumption that the centroid of a cluster can describe the documents which compose the cluster. We do not have a precise way to describe the variance within a cluster (given they can be overlapping or poorly formed), nor do we have a precise method to understand what the composition of a cluster implies about the relatedness of documents corresponding to vectors in the cluster.
 
-However, the uncertainty of what might be found in a cluster may not 
-
 * Unclear, indescribable Clusters (remember the "NGO / administrative" cluster?)
+
+Among the clusters found in the nonprofit summaries dataset ((one)[https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb], (two)[https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb])
+
 * Ties (label as both clusters?); or org completely off map
 
 ### Future Developments
-* New Datasets w/non-clean text
+
+Document embeddings show promise in finding relative descriptions for nonprofits. Future developments for these embeddings include building a classifier as well as training the embedding model on differing datasets.
