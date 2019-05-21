@@ -136,10 +136,11 @@ Once clusters are either prescribed or attained algorithmically, we can attempt 
 
 ## Conclusions and findings
 
-1 - Uncertainties
-* We've looked @ centroids to "describe" clusters, but had uncertainty regarding the "composition of clusters"; does this matter? (Aryn, expand!)
+### Uncertainties
+
+We've looked @ centroids to "describe" clusters, but had uncertainty regarding the "composition of clusters"; does this matter? (Aryn, expand!)
 * Unclear, indescribable Clusters (remember the "NGO / administrative" cluster?)
 * Ties (label as both clusters?); or org completely off map
 
-2 - Future Developments
+### Future Developments
 * New Datasets w/non-clean text
