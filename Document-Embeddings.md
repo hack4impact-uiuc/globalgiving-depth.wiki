@@ -134,11 +134,16 @@ Given the findings that clustering document embeddings creates clusters of docum
 
 Once clusters are either prescribed or attained algorithmically, we can attempt classification. Each cluster has a centroid, or a vector which represents the center of the cluster. Assuming that the distance from any given vector and a centroid indicates how closely that vector is related to that centroid's cluster, we can classify bodies of text by generating the document vector and comparing it to existing centroids.
 
-## Conclusions and findings
+## Conclusions and Findings
 
 ### Uncertainties
 
 We've looked @ centroids to "describe" clusters, but had uncertainty regarding the "composition of clusters"; does this matter? (Aryn, expand!)
+
+In the process of inspecting the clusters we obtained from the described method, we made the assumption that the centroid of a cluster can describe the documents which compose the cluster. We do not have a precise way to describe the variance within a cluster (given they can be overlapping or poorly formed), nor do we have a precise method to understand what the composition of a cluster implies about the relatedness of documents corresponding to vectors in the cluster.
+
+However, the uncertainty of what might be found in a cluster may not 
+
 * Unclear, indescribable Clusters (remember the "NGO / administrative" cluster?)
 * Ties (label as both clusters?); or org completely off map
 
