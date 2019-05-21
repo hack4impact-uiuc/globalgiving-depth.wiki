@@ -142,7 +142,7 @@ In the process of inspecting the clusters we obtained from the described method,
 
 * Unclear, indescribable Clusters (remember the "NGO / administrative" cluster?)
 
-Among the clusters found in the nonprofit summaries dataset ((one)[https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb], (two)[https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb])
+Among the clusters found in the nonprofit summaries dataset ([one](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/centroid_analysis.ipynb), [two](https://github.com/hack4impact-uiuc/globalgiving-depth/blob/master/clustering/document_vectors.ipynb))
 
 * Ties (label as both clusters?); or org completely off map
 
